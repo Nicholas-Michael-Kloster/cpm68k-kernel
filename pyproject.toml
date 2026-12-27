@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpm68k-kernel"
+version = "0.1.0"
+description = "Clean-room CP/M-68K loader, BDOS/BIOS TRAP runtime, CP/NET 1.0 synchronous protocol engine, Halbwachs P'=P->B verification wrappers, and SymPy algebraic invariant proofs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "sympy>=1.12"]
+
+[project.scripts]
+cpm68k-kernel = "cpm68k_kernel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
